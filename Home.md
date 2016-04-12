@@ -4,4 +4,4 @@ Just jotting down some notes to myself...
 
 Need to:
 
-[ ] Create another branch `dev` which targets a new atmosphere release `mdl-edge`.
+- [ ] Create another branch `dev` which targets a new atmosphere release `mdl-edge`.
